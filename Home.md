@@ -1,0 +1,1 @@
+The wiki isn't organized. I just create a page for something when I make it; or that's the idea.
